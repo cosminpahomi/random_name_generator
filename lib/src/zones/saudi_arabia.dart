@@ -5,6 +5,9 @@ class SaudiArabia extends Zone {
   @override
   String id = "saudi_arabia";
 
+  @override
+  String get countryCode => "SA";
+
   SaudiArabia() {
     surnames = [
       "Al-Mansour",

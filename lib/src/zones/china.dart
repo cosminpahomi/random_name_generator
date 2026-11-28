@@ -4,6 +4,10 @@ import '../zone.dart';
 class China extends Zone {
   @override
   String id = "china";
+
+  @override
+  String get countryCode => "CN";
+
   China() {
     surnames = [
       // List of surnames

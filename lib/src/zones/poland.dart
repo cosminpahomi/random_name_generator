@@ -5,6 +5,9 @@ class Poland extends Zone {
   @override
   String id = "poland";
 
+  @override
+  String get countryCode => "PL";
+
   Poland() {
     surnames = [
       "Nowak",

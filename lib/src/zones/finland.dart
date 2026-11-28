@@ -4,6 +4,10 @@ import '../zone.dart';
 class Finland extends Zone {
   @override
   String id = "finland";
+
+  @override
+  String get countryCode => "FI";
+
   Finland() {
     surnames = [
       // List of surnames

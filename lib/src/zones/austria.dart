@@ -5,6 +5,9 @@ class Austria extends Zone {
   @override
   String id = "austria";
 
+  @override
+  String get countryCode => "AT";
+
   Austria() {
     surnames = [
       // List of surnames

@@ -33,6 +33,9 @@ abstract class Zone {
   /// Zone name
   abstract String id;
 
+  // Country code for the zone (used to display flag emoji icons / default)
+  String get countryCode;
+
   /// List of surnames
   List<String> surnames = [];
 

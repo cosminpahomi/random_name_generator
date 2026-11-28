@@ -6,6 +6,9 @@ class Turkey extends Zone {
   String id = "turkey";
   bool _twoSurnames = false;
 
+  @override
+  String get countryCode => "TR";
+
   Turkey({bool twoSurnames = false}) {
     _twoSurnames = twoSurnames;
     surnames = [

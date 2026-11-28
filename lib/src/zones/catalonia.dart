@@ -6,6 +6,9 @@ class Catalonia extends Zone {
   String id = "catalonia";
   bool _twoSurnames = false;
 
+  @override
+  String get countryCode => "ES";
+
   Catalonia({bool twoSurnames = false}) {
     _twoSurnames = twoSurnames;
     surnames = [

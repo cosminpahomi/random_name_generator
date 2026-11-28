@@ -5,6 +5,9 @@ class Israel extends Zone {
   @override
   String id = "israel";
 
+  @override
+  String get countryCode => "IL";
+
   Israel() {
     surnames = [
       // List of surnames
